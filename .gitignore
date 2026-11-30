@@ -1,0 +1,21 @@
+# virtual environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# outputs created by the app
+outputs/
+results/
+runs/
+
+# videos, datasets and archives (licences, size)
+*.mp4
+*.avi
+*.mov
+*.mkv
+datasets/
+*.zip
+
+# secrets and personal files
+.env
+*.pdf

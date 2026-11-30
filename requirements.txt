@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+numpy
+pandas
+scipy
+pillow
+pytesseract
+tabulate
+imageio-ffmpeg
+# imageio-ffmpeg = an ffmpeg you do not have to install (sound inside the saved video; converts AV1/HEVC videos). Tesseract OCR is separate (speed stamp reading)
+# Colab: apt-get install -y tesseract-ocr ffmpeg espeak-ng

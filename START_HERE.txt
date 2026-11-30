@@ -1,0 +1,26 @@
+ROADVISION - START HERE
+
+What is in this folder
+  pothole_best.pt      the pothole detector (YOLO26n, 80 epochs, 960 px)
+  lane_model_ft1.pt    the lane model to use (stage 2, fine-tuned on your own frames)
+  lane_model_best.pt   the older lane model (stage 1). Do NOT pick this one for the demo:
+                       it misses a lane line too often, so the tracker says LANE NOT CLEAR.
+
+First time only (PowerShell, inside this folder)
+  py -3.12 -m venv .venv
+  .\.venv\Scripts\Activate.ps1
+  python -m pip install --upgrade pip
+  python -m pip install -r requirements.txt
+
+Start the app
+  python roadvision_app.py          (or double-click start_roadvision.bat)
+
+Check in the window (left side, "weights")
+  Pothole weights = pothole_best.pt
+  Lane weights    = lane_model_ft1.pt
+
+For the demo
+  1. Process every demo clip BEFORE the session (START TEST, once per stage you will show).
+  2. Speed: use "read the stamp" or a speed CSV. With "Assumed constant" there is no beep or voice.
+  3. Play the finished runs with "Previous result".
+  4. Full instructions: README_APP.md. Warnings explained: WARNING_GUIDE.md.
